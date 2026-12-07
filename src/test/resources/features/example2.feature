@@ -7,3 +7,4 @@ Feature: General Test Steps
   @generalTestFail
   Scenario: generalTestFail
     * "https://www.testinium.com" sayfasina git
+    * "txtInput" elementine "testinium" degerini yaz
