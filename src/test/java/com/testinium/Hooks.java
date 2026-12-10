@@ -46,14 +46,14 @@ public class Hooks {
         if (browser.equals("firefox")) {
             FirefoxOptions options = firefoxOptions();
             // key vb. herhangi bir vendor capability EKLEME!
-            options.addArguments("--disable-dev-shm-usage");
+            // options.addArguments("--disable-dev-shm-usage");
             options.addArguments("--no-sandbox");
             options.addArguments("--disable-gpu");
             driver = new TestiniumSeleniumDriver(grid, options);
         } else {
             ChromeOptions options = chromeOptions();
             // key vb. herhangi bir vendor capability EKLEME!
-            options.addArguments("--disable-dev-shm-usage");
+            // options.addArguments("--disable-dev-shm-usage");
             options.addArguments("--no-sandbox");
             options.addArguments("--disable-gpu");
             driver = new TestiniumSeleniumDriver(grid, options);
